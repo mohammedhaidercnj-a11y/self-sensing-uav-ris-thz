@@ -1,0 +1,7 @@
+snr=14.0 K=None | abp=2.533@1.0 abp_m=0.944@1.5 abp_anti=2.897@0.75 abp_anti_m=0.934@1.5
+snr=0.0 K=None | abp=1.786@1.0 abp_m=0.936@1.5 abp_anti=1.816@1.0 abp_anti_m=0.922@1.5
+snr=-5.0 K=None | abp=1.760@1.0 abp_m=0.920@1.5 abp_anti=1.767@1.0 abp_anti_m=0.922@1.5
+snr=-10.0 K=None | abp=1.832@1.5 abp_m=0.798@1.5 abp_anti=1.838@1.0 abp_anti_m=0.900@1.5
+snr=14.0 K=5.0 | abp=22.907@0.5 abp_m=20.032@0.5 abp_anti=2.866@0.75 abp_anti_m=0.918@1.5
+snr=0.0 K=5.0 | abp=5.357@1.5 abp_m=3.088@1.5 abp_anti=1.792@1.0 abp_anti_m=0.918@1.5
+snr=-5.0 K=5.0 | abp=2.708@1.5 abp_m=1.417@1.5 abp_anti=1.769@1.0 abp_anti_m=0.903@1.5

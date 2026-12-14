@@ -1,0 +1,1 @@
+[matched] 6 v=30.0 K=10.0 paths=direct cfo=5000.0 ph=10.0 amp=1.0 lat=1 fd+=0.0 on=None b=None blk=None | three:59.75%/0.191 adaptive:1.77%/0.308 adaptive_ekf:0.35%/0.313 abp:21.38%/0.270 abp_anti:1.46%/0.306 hbt:43.16%/0.235 abp_m:9.06%/0.297 abp_anti_m:0.21%/0.309 genie:0.322 noRIS:0.045 | det fa=0.0000 miss=0.0347 | qv=-

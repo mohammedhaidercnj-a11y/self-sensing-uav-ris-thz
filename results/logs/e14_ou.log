@@ -1,0 +1,2 @@
+[ou] 0 Na=24 v=1.4 vib=None tau=0.005 t_ou=0.2 | proposed: out=0.00% L=0.007 pred=nan/nan  proposed_g: out=0.00% L=0.010 pred=nan/nan  abp: out=0.00% L=0.007 pred=nan/nan  hbt: out=0.00% L=0.070 pred=nan/nan  genie: out=0.00% L=0.000 pred=nan/nan [36s]
+[ou] 1 Na=48 v=1.4 vib=None tau=0.005 t_ou=0.2 | proposed: out=0.00% L=0.021 pred=nan/nan  proposed_g: out=0.00% L=0.043 pred=nan/nan  abp: out=0.00% L=0.021 pred=nan/nan  hbt: out=0.00% L=0.083 pred=nan/nan  genie: out=0.00% L=0.000 pred=nan/nan [176s]

@@ -1,0 +1,4 @@
+method,Na,v_mps,amp_db,phase_deg,cfo_hz,k_db,trials,cell_amp_db,cell_deg,calib,loss_mean_db,loss_p01_db,outage,outage_ci_lo,outage_ci_hi,trials_with_outage,any_outage_ci_hi
+abp_anti,48,1.4,0.0,0.0,0.0,20.0,100,nan,nan,False,0.016575806804063883,0.11015166275511253,0.0,0.0,0.0,0,0.03621669264517641
+abp_anti,48,1.4,0.0,0.0,0.0,10.0,100,nan,nan,False,0.016575806804063883,0.11015166275511253,0.0,0.0,0.0,0,0.03621669264517641
+abp_anti,48,1.4,0.0,0.0,0.0,5.0,100,nan,nan,False,0.016575806804063883,0.11015166275511253,0.0,0.0,0.0,0,0.03621669264517641

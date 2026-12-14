@@ -1,0 +1,18 @@
+psi3dB=6.42 deg; RIS SNR 9.74..14.00 dB; direct LOS SNR 42.3..45.8 dB
+att_direct_db: 60.0 .. 60.0
+K_ground_db: 32.0 .. 33.0
+K_wall_db: 36.6 .. 38.5
+K_direct_Lb0_db: 27.4 .. 28.3
+K_direct_Lb20_db: 47.4 .. 48.3
+K_direct_Lb40_db: 67.4 .. 68.3
+break-even L_b: 31.8, 31.9, 32.6
+L_b=0: no-UAV SNR 45.8 dB SE 15.23 | RIS SE 4.71
+L_b=20: no-UAV SNR 25.8 dB SE 8.59 | RIS SE 4.71
+L_b=30: no-UAV SNR 15.8 dB SE 5.30 | RIS SE 4.71
+L_b=40: no-UAV SNR 5.8 dB SE 2.28 | RIS SE 4.71
+L_b=50: no-UAV SNR -4.2 dB SE 0.47 | RIS SE 4.71
+L_b=60: no-UAV SNR -14.2 dB SE 0.05 | RIS SE 4.71
+{'sigma_deg': 0.5, 'mean_loss_db': 0.14550147450828366, 'p99_loss_db': 0.6660324789846227, 'max_rate_deg_s_30mps': 71.23429221532076, 'psi3db_deg': np.float64(6.422849834769609), 'rotation_in_3_slots_deg': 0.0002137028766459623}
+{'sigma_deg': 1.0, 'mean_loss_db': 0.5806806786097741, 'p99_loss_db': 2.665113051927208, 'max_rate_deg_s_30mps': 71.23429221532076, 'psi3db_deg': np.float64(6.422849834769609), 'rotation_in_3_slots_deg': 0.0002137028766459623}
+{'sigma_deg': 2.0, 'mean_loss_db': 2.3141445522345543, 'p99_loss_db': 10.586756624486364, 'max_rate_deg_s_30mps': 71.23429221532076, 'psi3db_deg': np.float64(6.422849834769609), 'rotation_in_3_slots_deg': 0.0002137028766459623}
+{'sigma_deg': 3.0, 'mean_loss_db': 5.195685600522821, 'p99_loss_db': 23.905015379150708, 'max_rate_deg_s_30mps': 71.23429221532076, 'psi3db_deg': np.float64(6.422849834769609), 'rotation_in_3_slots_deg': 0.0002137028766459623}

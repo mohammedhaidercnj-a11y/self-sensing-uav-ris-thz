@@ -1,0 +1,1 @@
+[rev] 1 v=30.0 K=10.0 paths=direct cfo=5000.0 ph=10.0 amp=1.0 lat=1 fd+=0.0 on=None b=None blk=None | three:45.30%/3.786 adaptive:0.00%/4.330 adaptive_ekf:0.00%/4.332 abp:0.14%/4.332 hbt:1.05%/4.190 genie:4.370 noRIS:1.813 | det fa=0.0000 miss=0.0000 | qv=-

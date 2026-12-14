@@ -1,0 +1,4 @@
+quantity,rms_relative_difference
+rotation_old_vs_new,0.02195079326992775
+rotation_intrinsic_vs_extrinsic,0.04216580950076769
+translation_norm_old_vs_new,2.1136913601987182e-16

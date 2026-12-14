@@ -1,0 +1,11 @@
+case 4 drift s=0.01 v=2.8 tau=1ms sim=0.01484 model=0.01490
+case 4 drift s=0.01 v=2.8 tau=2ms sim=0.00786 model=0.00793
+case 4 drift s=0.01 v=2.8 tau=3ms sim=0.00562 model=0.00573
+case 4 drift s=0.01 v=2.8 tau=4ms sim=0.00462 model=0.00477
+case 4 drift s=0.01 v=2.8 tau=6ms sim=0.00396 model=0.00421
+case 4 drift s=0.01 v=2.8 tau=8ms sim=0.00415 model=0.00448
+case 4 drift s=0.01 v=2.8 tau=11ms sim=0.00525 model=0.00575
+case 4 drift s=0.01 v=2.8 tau=16ms sim=0.00876 model=0.00948
+case 4 drift s=0.01 v=2.8 tau=23ms sim=0.01647 model=0.01758
+case 4 drift s=0.01 v=2.8 tau=32ms sim=0.03084 model=0.03256
+case 4 drift s=0.01 v=2.8 tau=45ms sim=0.06130 model=0.06306

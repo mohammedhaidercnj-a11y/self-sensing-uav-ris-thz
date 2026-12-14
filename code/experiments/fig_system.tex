@@ -1,0 +1,113 @@
+% Figure 1: system model (TikZ). Compile: pdflatex fig_system.tex -> fig_loop.pdf (see fig_system.py)
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{amsmath,amssymb,bm}
+\usetikzlibrary{arrows.meta,patterns,calc,decorations.pathreplacing,shadings}
+\definecolor{risblue}{HTML}{257DE0}
+\definecolor{ctrl}{HTML}{F47230}
+\definecolor{block}{HTML}{D6336C}
+\definecolor{gold}{HTML}{E8C96B}
+\definecolor{golddark}{HTML}{8A6D12}
+\begin{document}
+\begin{tikzpicture}[font=\small, >={Stealth[length=2.2mm]}]
+  % ---------------- ground and world frame
+  \draw[gray!70, line width=0.6pt] (-0.3,0) -- (15.3,0);
+  \foreach \x in {-0.2,0.2,...,15.2} \draw[gray!40] (\x,0) -- (\x-0.18,-0.18);
+  \begin{scope}[shift={(-0.1,5.6)}]
+    \draw[->, line width=0.5pt] (0,0) -- (0.8,0) node[right] {$x$};
+    \draw[->, line width=0.5pt] (0,0) -- (0,0.8) node[above] {$z$};
+    \draw[->, line width=0.5pt] (0,0) -- (0.45,0.4) node[above right, inner sep=1pt] {$y$};
+  \end{scope}
+
+  % ---------------- base station
+  \coordinate (B) at (1.0,3.55);
+  \draw[line width=1.1pt] (1.0,0) -- (1.0,3.2);
+  \draw[line width=0.9pt, fill=white] (0.72,3.62) -- (1.28,3.62) -- (1.0,3.2) -- cycle;
+  \node[anchor=east, align=right] at (0.7,3.4) {BS\\$\mathbf p_B$};
+
+  % ---------------- obstacle
+  \fill[gray!15] (3.6,0) rectangle (4.5,3.4);
+  \draw[pattern=north east lines, pattern color=gray!55, draw=gray!70] (3.6,0) rectangle (4.5,3.4);
+  \node[rotate=90, fill=gray!15, inner sep=1.5pt] at (4.05,1.35) {obstacle};
+
+  % ---------------- UAV and RIS
+  \coordinate (Q) at (7.6,5.25);
+  \begin{scope}[shift={(Q)}, rotate=-4]
+    % airframe
+    \draw[line width=0.8pt, fill=gray!65] (-0.45,0.42) rectangle (0.45,0.66);
+    \draw[line width=0.8pt] (-0.4,0.6) -- (-1.25,0.78) (0.4,0.6) -- (1.25,0.78);
+    \draw[fill=gray!20, draw=gray!70] (-1.25,0.84) ellipse (0.55 and 0.07);
+    \draw[fill=gray!20, draw=gray!70] (1.25,0.84) ellipse (0.55 and 0.07);
+    \draw[line width=0.7pt] (-0.25,0.42) -- (-0.45,0.1) (0.25,0.42) -- (0.45,0.1);
+    % RIS panel with N x N elements (side view)
+    \draw[line width=0.7pt, fill=gold] (-1.1,-0.06) rectangle (1.1,0.1);
+    \foreach \i in {-0.9,-0.7,...,0.95} \draw[golddark, line width=0.3pt] (\i,-0.06) -- (\i,0.1);
+    % body frame
+    \draw[->, line width=0.5pt] (0,0.02) -- (0.85,0.02);
+    \node[anchor=north, inner sep=1pt] at (0.75,-0.08) {};
+    \draw[->, line width=0.5pt] (0,0.02) -- (0,-0.75) node[below, inner sep=1pt] {$\hat{\mathbf n}$};
+    % element n
+    \coordinate (En) at (0.7,0.02);
+    \fill[black] (En) circle (1.2pt);
+  \end{scope}
+  \node[anchor=east, inner sep=1pt] at ($(Q)+(-1.18,0.02)$) {$\mathbf q$};
+  \draw[line width=0.3pt, gray!70] ($(Q)+(-1.16,0.02)$) -- ($(Q)+(-0.04,0.0)$);
+  \fill (Q) circle (1.2pt);
+  \draw[decorate, decoration={brace, amplitude=3pt, mirror}, line width=0.4pt]
+        ($(Q)+(0.03,-0.14)$) -- ($(Q)+(0.68,-0.19)$) node[midway, below=2pt] {$\mathbf r_n$};
+  \node[anchor=west] at ($(Q)+(1.25,0.05)$) {RIS, $N\times N$, phases $\theta_n$};
+  % pose error of the platform
+  \draw[<->, line width=0.7pt, gray!80!black] ($(Q)+(-1.45,0.62)$) arc[start angle=120, end angle=215, radius=0.45];
+  \node[gray!30!black] at ($(Q)+(-2.0,0.45)$) {$\bm\omega$};
+  \draw[->, line width=0.7pt, gray!80!black] ($(Q)+(-0.2,1.05)$) -- node[pos=0.45, above left, inner sep=1pt] {$\mathbf t$} ($(Q)+(0.35,1.35)$);
+  \node[align=left, anchor=west, gray!30!black] at ($(Q)+(0.65,1.15)$)
+       {pose error $\mathbf e=[\mathbf t^{\mathsf T},\bm\omega^{\mathsf T}]^{\mathsf T}$\\(jitter and hover drift)};
+
+  % ---------------- user (car)
+  \coordinate (U) at (12.2,1.12);
+  \begin{scope}[shift={(12.2,0)}]
+    \draw[line width=0.8pt, fill=risblue!12, rounded corners=2pt] (-0.85,0.17) rectangle (0.85,0.55);
+    \draw[line width=0.8pt, fill=risblue!12] (-0.48,0.55) -- (-0.28,0.85) -- (0.32,0.85) -- (0.52,0.55);
+    \draw[fill=black] (-0.5,0.17) circle (0.15) (0.5,0.17) circle (0.15);
+    \draw[line width=0.9pt] (0,0.85) -- (0,1.1);
+  \end{scope}
+  \fill (U) circle (1.2pt);
+  \node[anchor=east, inner sep=1pt] at ($(U)+(-0.95,-0.2)$) {user, $\mathbf p_U$};
+  \draw[->, line width=0.8pt] (13.25,0.36) -- (14.25,0.36) node[right] {$\mathbf v$};
+  \draw[->, line width=0.7pt] ($(U)+(0.04,0.04)$) -- ($(U)+(0.7,0.25)$) node[above] {$\bm\delta$};
+
+  % ---------------- cascaded RIS path (exact spherical wave, element n)
+  \path (Q) ++(-4:0.7) coordinate (Enw);
+  \draw[risblue, line width=1.1pt] (B) -- node[pos=0.45, above, sloped] {$d_{B,n}=\|\mathbf x_n-\mathbf p_B\|$} (Enw);
+  \draw[risblue, line width=1.1pt] (Enw) -- node[pos=0.52, above, sloped] {$d_{U,n}=\|\mathbf x_n-\mathbf p_U-\bm\delta\|$} (U);
+
+  % ---------------- direct path (blocked) and residual
+  \path (B) -- (U) coordinate[pos=0.226] (Hit);
+  \draw[block, line width=0.9pt, dash pattern=on 4pt off 2.5pt] (B) -- (Hit);
+  \draw[block, line width=1.2pt] ($(Hit)+(-0.12,-0.12)$) -- ($(Hit)+(0.12,0.12)$) ($(Hit)+(-0.12,0.12)$) -- ($(Hit)+(0.12,-0.12)$);
+  \draw[block!60, line width=0.5pt, dash pattern=on 1pt off 2pt] ($(B)!0.31!(U)$) -- (U);
+  \node[block, align=center, anchor=north] at (2.25,2.55) {direct path\\blocked};
+  \node[block!80!black, anchor=north, align=center] at (7.9,2.55) {residual $a_{\rm b}$: $K$ dB below the RIS path};
+
+  % ---------------- control link
+  \draw[ctrl, ->, line width=0.8pt, dash pattern=on 3pt off 2pt] (1.05,3.75) to[bend left=22]
+        node[pos=0.42, above, sloped] {control link: $\hat{\mathbf c}$} ($(Q)+(-0.55,0.55)$);
+
+  % ---------------- inset: one subspace, one-bit probes
+  \begin{scope}[shift={(12.45,2.85)}]
+    \draw[gray!60, rounded corners=3pt, fill=white] (-0.45,-0.85) rectangle (3.1,2.15);
+    \node[anchor=north west, align=left, inner sep=1pt] at (-0.35,2.08) {RIS phase error};
+    \shade[left color=white, right color=risblue!70, draw=black, line width=0.4pt] (-0.25,0.35) rectangle (0.75,1.35);
+    \node[below, inner sep=1.5pt] at (0.25,0.35) {$\bm\phi=\mathbf G\mathbf c$};
+    \foreach \s/\lab [count=\k] in {0/{$p_1$},1/{$p_2$}} {
+      \begin{scope}[shift={(0.95+1.0*\k-1.0+0.05,0)}]
+        \draw[line width=0.4pt, fill=gold] (0,0.35) rectangle (0.8,1.15);
+        \ifnum\k=1 \fill[golddark] (0.4,0.35) rectangle (0.8,1.15); \else \fill[golddark] (0,0.35) rectangle (0.8,0.75); \fi
+        \draw[line width=0.4pt] (0,0.35) rectangle (0.8,1.15);
+        \node[below, inner sep=1.5pt] at (0.4,0.35) {\lab};
+      \end{scope}
+    }
+    \node[align=left, anchor=north west, inner sep=1pt, font=\footnotesize] at (-0.35,-0.25)
+         {$\bm\delta_\perp$ and $\bm\omega$: same 2-D ramp};
+  \end{scope}
+\end{tikzpicture}
+\end{document}

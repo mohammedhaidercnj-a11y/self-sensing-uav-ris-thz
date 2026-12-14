@@ -1,0 +1,11 @@
+case 1 diff s=4.0 v=0.0 tau=1ms sim=0.01486 model=0.01593
+case 1 diff s=4.0 v=0.0 tau=2ms sim=0.00887 model=0.00994
+case 1 diff s=4.0 v=0.0 tau=3ms sim=0.00760 model=0.00865
+case 1 diff s=4.0 v=0.0 tau=4ms sim=0.00744 model=0.00854
+case 1 diff s=4.0 v=0.0 tau=6ms sim=0.00844 model=0.00951
+case 1 diff s=4.0 v=0.0 tau=8ms sim=0.00986 model=0.01106
+case 1 diff s=4.0 v=0.0 tau=11ms sim=0.01274 model=0.01378
+case 1 diff s=4.0 v=0.0 tau=16ms sim=0.01754 model=0.01873
+case 1 diff s=4.0 v=0.0 tau=23ms sim=0.02467 model=0.02595
+case 1 diff s=4.0 v=0.0 tau=32ms sim=0.03471 model=0.03540
+case 1 diff s=4.0 v=0.0 tau=45ms sim=0.04722 model=0.04918

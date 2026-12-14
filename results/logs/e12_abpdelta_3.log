@@ -1,0 +1,1 @@
+[abpdelta] 3 v=30.0 K=None paths=direct cfo=5000.0 ph=10.0 amp=1.0 lat=1 fd+=0.0 on=None b=None blk=None | adaptive:0.00%/4.343 abp:0.00%/4.339 abp_anti:0.00%/4.323 genie:4.370 noRIS:0.000 | det fa=0.0025 miss=0.0000 | qv=-
