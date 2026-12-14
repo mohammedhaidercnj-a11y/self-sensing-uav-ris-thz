@@ -1,4 +1,4 @@
-"""E15 - Wideband operation and beam squint (revision 3).
+"""E15 - Wideband operation and beam squint.
 
 The vehicular pass of E11 (96x96 RIS, car at 30 m/s, tau = 1 ms, 0.5-ms step,
 0.2-s trials) with a signal of bandwidth B around 300 GHz, sampled at M = 5

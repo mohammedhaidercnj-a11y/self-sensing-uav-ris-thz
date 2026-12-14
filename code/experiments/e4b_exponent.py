@@ -1,4 +1,4 @@
-"""E4b - Exponent of the sensing-rate law (revision).
+"""E4b - Exponent of the sensing-rate law.
 
 Proposition 4 (generalized sensing rate): if the dispersion grows between
 sensing instants as S_post + c t^(2H), the optimal interval is

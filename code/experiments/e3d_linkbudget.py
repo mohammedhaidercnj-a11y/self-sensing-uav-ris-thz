@@ -1,5 +1,5 @@
 """E3d - Pedestrian tracking with the link-budget SNR of each surface and the
-sensing interval of Proposition 4 (revision 3).
+sensing interval of Proposition 4.
 
 E3 runs every surface at the 14-dB SNR of the 24x24 reference link and senses
 every 5 ms. Here each surface gets its own link-budget SNR (Table budget: 7.2,

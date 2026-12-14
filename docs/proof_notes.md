@@ -23,5 +23,5 @@ This file records, for every analytical result of the manuscript, where it is pr
 ## Corrections made during the work
 
 - The sign of the equivalent tilt in the first draft was wrong; the numerical check caught it.
-- An earlier note claimed probe off-diagonals of ~1e-12; the true value is 0.5 % of the diagonal (the full-FIM coupling is < 1e-6).
+- The probe off-diagonals are 0.5 % of the diagonal, not ~1e-12 (the full-FIM coupling is < 1e-6).
 - E5 first applied NWU position increments directly along the simulation axes and used Euler-angle differences as the rotation vector. The replay now builds rotation matrices from the XYZ (roll–pitch–yaw) Euler angles, takes the body-frame increment R(t0)ᵀR(t), maps the body axes to the RIS axes (panel facing down) and rotates the position increments into the simulated RIS frame. The rotation increments changed by 2.2 % rms; results are reported after the correction.

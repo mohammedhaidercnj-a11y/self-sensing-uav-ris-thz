@@ -1,5 +1,5 @@
 """E16b - Pilot energy of each scheme when the reference slot doubles as the
-demodulation reference (revision 4; analysis of results/e16_abp_matched.csv,
+demodulation reference (analysis of results/e16_abp_matched.csv,
 no new simulation).
 
 The reference slot y0 of the three-slot round is received on the focused word,

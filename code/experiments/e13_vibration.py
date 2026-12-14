@@ -20,7 +20,7 @@ of the estimates) trades tracking speed for vibration rejection.
 
 Schemes: proposed (3 slots, loop gain 1), proposed_g (loop gain G_LP), abp (4 slots),
 hbt (hierarchical codebook search, 4 L slots), all every tau; genie.
-Revision scheme 'harm' (rotor-aware feed-forward): the vibration frequency f is known
+Scheme 'harm' (rotor-aware feed-forward): the vibration frequency f is known
 from the motor-speed telemetry of the flight controller. The same three-slot probe
 round, taken at dithered instants (mean interval tau, uniform jitter of +-tau/2 so
 that the vibration phase is not aliased), drives two loops on the measured residual
@@ -191,7 +191,7 @@ def configs(part):
     if part in ("ou", "all"):
         for Na in (24, 48):
             out.append(dict(Na=Na, v=1.4, vib=None, tau=5e-3, t_ou=0.2))
-    if part == "harm":                                     # revision: rotor-aware feed-forward
+    if part == "harm":                                     # rotor-aware feed-forward
         for Na, a_deg in ((24, 0.2), (48, 0.1), (48, 0.2)):
             for f in (100.0, 200.0):
                 out.append(dict(Na=Na, v=1.4, vib=(np.deg2rad(a_deg), f), tau=5e-3, horizon=0.4,

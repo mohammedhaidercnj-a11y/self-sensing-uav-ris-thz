@@ -1,4 +1,4 @@
-"""E5c - Per-flight statistics of the LIVE-RIS motion traces (revision 3).
+"""E5c - Per-flight statistics of the LIVE-RIS motion traces.
 
 For each of the 18 motion-capture flights: duration, number of 0.5-s windows,
 rms attitude change and rms position change within a window (the quantities that

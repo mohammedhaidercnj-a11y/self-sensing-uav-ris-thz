@@ -1,4 +1,4 @@
-"""E2f - Accuracy per unit of pilot energy (revision).
+"""E2f - Accuracy per unit of pilot energy.
 
 One sensing round on the exact channel of the 24x24 pedestrian geometry, from a
 random error c0 in the two ramp coordinates. Every estimator returns the

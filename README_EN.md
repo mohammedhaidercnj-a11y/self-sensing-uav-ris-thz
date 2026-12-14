@@ -28,8 +28,8 @@ E5 needs the LIVE-RIS dataset (Zenodo record 23011126, CC BY 4.0): extract
 writes its CSV to `results/`. Scripts that take an index (`e3d`, `e12 ... i`,
 `e15`) run one configuration per process and can run in parallel. Seeds and
 settings: the last section of this file.
-Every scheme added in a revision draws its pilot noise from its own generator, so
-earlier columns reproduce exactly (checked: E16 vs E2f and E12 `matched` vs `fair`
+Every scheme added after the first runs draws its pilot noise from its own generator, so
+the other columns reproduce exactly (checked: E16 vs E2f and E12 `matched` vs `fair`
 differ by 0.0).
 
 ## Where each result comes from
@@ -64,10 +64,10 @@ results stated only in the text are listed by experiment.
 | E12, Table 9 | `e12_integrated.py rev i`, `fair i`, `matched i` (i = 0…6) | `e12_rev_<i>.csv`, `e12_fair_<i>.csv`, `e12_matched_<i>.csv` |
 | E12 ablations, sweeps, stress, thresholds, beam-pair offset (text) | `e12_integrated.py stress`, `reappear*`, `sweeps`, `latency`, `design*`, `abpdelta i` | `e12_*.csv` |
 | E13 (text) | `e13_vibration.py vib|ou|hbt|harm` | `e13_*.csv` |
-| E14, Table 10 (a)-(d), pointing (text); (b) is the antenna-floor sweep 20-40 dB (revision 5: TR 38.901 is specified only up to 100 GHz, so its shape is used as a generic pattern and its floor is swept) | `e14_link_physics.py` | `e14_bypass_paths.csv`, `e14_floor.csv`, `e14_value_uav.csv`, `e14_pointing.csv`, `e14_ris_size.csv` |
+| E14, Table 10 (a)-(d), pointing (text); (b) is the antenna-floor sweep 20-40 dB (TR 38.901 is specified only up to 100 GHz, so its shape is used as a generic pattern and its floor is swept) | `e14_link_physics.py` | `e14_bypass_paths.csv`, `e14_floor.csv`, `e14_value_uav.csv`, `e14_pointing.csv`, `e14_ris_size.csv` |
 | E17, Table 11 (standby path under intermittent blockage; hot, exhaustive and hierarchical re-acquisition) | `e17_blockage_standby.py` | `e17_blockage.csv` |
 | E15 (text) | `e15_wideband.py i`, i = 0…4 | `e15_wideband_<i>.csv` |
-| Figures | `make_figures.py`, `make_figures_rev.py` | `figures/` |
+| Figures | `make_figures.py`, `make_figures_extra.py` | `figures/` |
 
 ## Settings and random seeds
 

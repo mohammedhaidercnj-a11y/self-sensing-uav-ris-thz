@@ -34,7 +34,7 @@ Methods (same sensing instants, per-slot SNR and motion; independent noise):
                    then power, 8 slots (removes a bypass path exactly as the antipodal round)
   abp_m, abp_anti_m the same two beam pairs with the ratio inverted on the exact beam of the
                    RIS (selfsense.abp.MatchedRatio) instead of the Gaussian-beam artanh formula;
-                   own pilot-noise generator (seed + 900000), part 'matched' (revision 3)
+                   own pilot-noise generator (seed + 900000), part 'matched'
   (cfg abp_scale scales the pair offset delta of all ABP variants)
 References: genie (perfect CSI, no pilots) and no_ris (bypass paths only).
 Net spectral efficiency: (1 - pilot time / elapsed time) * mean log2(1 + SNR) of the
@@ -173,7 +173,7 @@ def run(fs, cfg, tau, trials, horizon, seed, methods=METHODS):
     steps = int(round(horizon / DT))
     n_rounds = 0
     noise = lambda: sigma * (rng.standard_normal(T) + 1j * rng.standard_normal(T)) / np.sqrt(2)
-    # revision methods draw their pilot noise from their own generator, so that the
+    # the added methods draw their pilot noise from their own generator, so that the
     # schemes of the original tables reproduce exactly
     rng_x = np.random.default_rng(seed + 700000)
     noise_x = lambda: sigma * (rng_x.standard_normal(T) + 1j * rng_x.standard_normal(T)) / np.sqrt(2)
@@ -472,7 +472,7 @@ def configs(part):
     if part.startswith("ekftune"):             # short tuning runs of the EKF velocity diffusion
         for qv in (0.01, 0.1, 1.0, 10.0):
             out.append((part, dict(BASE, v=30.0, K=None, ekf_qv=qv, seed=9100), 30, 0.25))
-    if part in ("rev", "fair", "matched"):     # revision: codebook baseline, adaptive+EKF, low SNR
+    if part in ("rev", "fair", "matched"):     # codebook baseline, adaptive+EKF, low SNR
         for K in (None, 10.0, 5.0):
             out.append((part, dict(BASE, K=K), 40, 0.25))
         for snr in (0.0, -5.0):

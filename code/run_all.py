@@ -43,7 +43,7 @@ STEPS = [
     "experiments/e8b_ekf_snr.py tune",
     "experiments/e8b_ekf_snr.py main 1.0",
     "experiments/e1d_b_validity.py",
-    # revision: codebook baseline, adaptive loop + EKF, low SNR (Table tab:rev);
+    # codebook baseline, adaptive loop + EKF, low SNR (Table tab:rev);
     # one process per configuration -> results/e12_rev_<i>.csv (they can run in parallel)
     "experiments/e12_integrated.py rev 0",
     "experiments/e12_integrated.py rev 1",
@@ -56,7 +56,7 @@ STEPS = [
     "experiments/e13_vibration.py vib",
     "experiments/e13_vibration.py ou",
     "experiments/e13_vibration.py hbt",
-    # revision: rotor-aware feed-forward, equal-energy test, exponent law,
+    # rotor-aware feed-forward, equal-energy test, exponent law,
     # imperfect inversion, antipodal beam pair and its offset sweep
     "experiments/e13_vibration.py harm",
     "experiments/e2f_energy.py",
@@ -67,14 +67,14 @@ STEPS = [
     *[f"experiments/e12_integrated.py fair {i}" for i in range(7)],
     *[f"experiments/e12_integrated.py abpdelta {i}" for i in range(12)],
     "experiments/fig_system.py",
-    # revision 3: matched-inversion beam pairs, per-surface link budget and tau*,
+    # matched-inversion beam pairs, per-surface link budget and tau*,
     # physical bypass paths / value of the UAV / pointing, wideband squint, flight table
     "experiments/e16_abp_matched.py",
     *[f"experiments/e12_integrated.py matched {i}" for i in range(7)],
     *[f"experiments/e3d_linkbudget.py {i}" for i in range(9)],
     "experiments/e14_link_physics.py",
     *[f"experiments/e15_wideband.py {i}" for i in range(5)],
-    # revision 4: extra-slot pilot energy (analysis of E16), standby path under intermittent blockage
+    # extra-slot pilot energy (analysis of E16), standby path under intermittent blockage
     "experiments/e16b_extra_slots.py",
     "experiments/e17_blockage_standby.py",
 ]

@@ -19,7 +19,7 @@ Methods:
   abp       power-only auxiliary-beam pairs (4 slots)
   abp_anti  fair beam pairs: every pair word and its inverse, coherent
             half-difference, then power ratio (8 slots)
-Revision impairment:
+Additional impairment:
   cell      non-ideal one-bit unit cell: the flipped state has relative
             response alpha * exp(j (pi + Delta)) instead of -1 (cell = (alpha_db,
             Delta_deg)); applies to the probes and to the inverted words

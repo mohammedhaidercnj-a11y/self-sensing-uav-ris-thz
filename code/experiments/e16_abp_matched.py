@@ -1,4 +1,4 @@
-"""E16 - Beam pairs with a matched ratio inversion (revision 3).
+"""E16 - Beam pairs with a matched ratio inversion.
 
 E2f compared the probe with auxiliary beam pairs whose power ratio is inverted
 with the Gaussian-beam formula c = artanh(r)/(2 mu delta). The RIS beam is not

@@ -1,5 +1,5 @@
 """E14 - Physical size of the paths that bypass the RIS, value of the UAV, and
-user-antenna pointing (revision 3; deterministic, no Monte Carlo).
+user-antenna pointing (deterministic, no Monte Carlo).
 
 E10/E12 parametrize a bypass path by its power K dB below the RIS path. Here K is
 derived from the geometry of E11/E12 with the same link budget (10 dBm, 30-dBi
@@ -16,9 +16,9 @@ Value of the UAV: without the UAV the two antennas point at each other and the
 link is the direct path through the obstacle; its SNR is compared with the RIS link.
 Pointing: angular rate of the UAV seen from the car and the gain lost by a
 pointing error psi ~ Rayleigh(sigma) of the roof antenna.
-Size of the RIS (revision 4): the break-even blockage loss above which the RIS
+Size of the RIS: the break-even blockage loss above which the RIS
 link beats the direct link, for N = 96 ... 256 cells per side (same geometry).
-Pattern floor (revision 5): TR 38.901 is specified up to 100 GHz, so its shape is
+Pattern floor: TR 38.901 is specified up to 100 GHz, so its shape is
 used only as a generic gain-scaled pattern; the bypass powers K are recomputed
 for floors of 20, 25, 30, 35 and 40 dB.
 

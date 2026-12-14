@@ -1,9 +1,9 @@
-"""Figures added in the revision (same style as make_figures.py).
+"""Additional figures (same style as make_figures.py).
 
 fig_e4b_exponent: loss versus interval for the diffusion cases, and the fitted
                   optimum interval versus the disturbance scale (exponents).
 fig_e2f_energy:   pilot energy each scheme needs for the probe's accuracy.
-Run:  python experiments/make_figures_rev.py   (from the code/ folder)
+Run:  python experiments/make_figures_extra.py   (from the code/ folder)
 """
 import glob
 import os
@@ -75,7 +75,7 @@ def fig_exponent():
 
 
 def fig_energy():
-    # revision 3: e16 repeats E2f with the same draws and adds the beam pairs
+    # e16 repeats E2f with the same draws and adds the beam pairs
     # inverted on the exact beam (matched); fall back to e2f if e16 is missing
     f16 = os.path.join(RES, "e16_abp_matched.csv")
     df = pd.read_csv(f16 if os.path.exists(f16) else os.path.join(RES, "e2f_energy.csv"))

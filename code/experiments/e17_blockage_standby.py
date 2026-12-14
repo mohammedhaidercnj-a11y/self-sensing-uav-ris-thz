@@ -1,5 +1,4 @@
-"""E17 - The UAV-mounted RIS as a standby path under intermittent blockage
-(revision 4).
+"""E17 - The UAV-mounted RIS as a standby path under intermittent blockage.
 
 E14 compares the UAV link with a direct link through an obstacle of fixed loss
 L_b and finds a break-even loss of about 32 dB for the 96x96 surface. Blockage
@@ -26,8 +25,8 @@ Schemes (all on the same blockage trace):
              RIS is re-acquired by exhaustive refresh (N^2 slots of 1 us, as
              the baseline of E3), during which no data flows, and the link
              stays on the UAV until the blockage ends.
-  cold_hs  : the same backup re-acquired by an SNR-aware hierarchical search
-             (revision 4b): level l = 1 ... ceil(log2 N^2) compares two beams
+  cold_hs  : the same backup re-acquired by an SNR-aware hierarchical search:
+             level l = 1 ... ceil(log2 N^2) compares two beams
              that each cover N^2 / 2^l cells, whose pilot SNR is the focused
              one times 2^l / N^2 (energy conservation); each beam is repeated
              until it reaches D_HS = 13 dB, so the search costs
