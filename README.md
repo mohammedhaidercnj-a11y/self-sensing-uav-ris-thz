@@ -54,8 +54,8 @@ E5 يحتاج بيانات LIVE-RIS: نزّل `risdataset.zip` من Zenodo (ال
 | E16b — طاقة الشرائح الإضافية فقط حين تُستعمل $y_0$ مرجعًا لفك التعديل (أرقام في النص) | `e16b_extra_slots.py` | `e16b_extra_slots.csv` |
 | أعمدة "ABP, matched" في جدول `tab:rev` | `e12_integrated.py matched i` لكل i من 0 إلى 6 | `e12_matched_<i>.csv` |
 | E3d — ميزانية الوصلة لكل سطح والفترة المثلى τ* (أرقام في النص) | `e3d_linkbudget.py i` لكل i من 0 إلى 8 | `e3d_linkbudget_<i>.csv` |
-| E14 — مسارات التجاوز الفيزيائية، قيمة الطائرة، خطأ توجيه الهوائي، وحجم السطح (الجدول 9: الجزء (a) مسح أرضية نمط الهوائي 20–40 dB في `e14_floor.csv`، والجزء (b) حجم السطح؛ الباقي في النص) | `e14_link_physics.py` | `e14_bypass_paths.csv`, `e14_value_uav.csv`, `e14_pointing.csv`, `e14_ris_size.csv` |
-| E17 — الطائرة مسارًا احتياطيًا تحت حجب متقطع، مع إعادة اكتساب شاملة وهرمية (الجدول 10) | `e17_blockage_standby.py` | `e17_blockage.csv` |
+| E14 — مسارات التجاوز الفيزيائية، قيمة الطائرة، خطأ توجيه الهوائي، وحجم السطح (الجدول 8: الجزء (a) مسح أرضية نمط الهوائي 20–40 dB في `e14_floor.csv`، والجزء (b) حجم السطح؛ الباقي في النص) | `e14_link_physics.py` | `e14_bypass_paths.csv`, `e14_value_uav.csv`, `e14_pointing.csv`, `e14_ris_size.csv` |
+| E17 — الطائرة مسارًا احتياطيًا تحت حجب متقطع، مع إعادة اكتساب شاملة وهرمية (الجدول 9) | `e17_blockage_standby.py` | `e17_blockage.csv` |
 | E15 — النطاق العريض وانحراف الحزمة حتى 10 GHz | `e15_wideband.py i` لكل i من 0 إلى 4 | `e15_wideband_<i>.csv` |
 | إحصاءات كل رحلة من LIVE-RIS (أرقام في النص) | `e5c_flight_table.py <مسار risdataset>` | `e5c_flight_table.csv` |
 

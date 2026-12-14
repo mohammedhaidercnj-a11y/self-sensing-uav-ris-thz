@@ -34,7 +34,7 @@ differ by 0.0).
 
 ## Where each result comes from
 
-Figure and table numbers are those of the compiled paper (Tables 1–10, Figs. 1–3);
+Figure and table numbers are those of the compiled paper (Tables 1–9, Figs. 1–4);
 results stated only in the text are listed by experiment. Figures marked
 "code only" are produced by the package but not printed in the paper.
 
@@ -62,12 +62,12 @@ results stated only in the text are listed by experiment. Figures marked
 | E8, Table 6 | `e8_snr_sweep.py`; EKF columns `e8b_ekf_snr.py tune`, `main 1.0` | `e8_snr_sweep.csv`, `e8b_ekf_*.csv` |
 | E10 (text) | `e10_impairments.py` (and parts `kfair`, `cell`) | `e10_impairments.csv`, `e10_kfair.csv`, `e10_cell.csv` |
 | E11 (text) | `e11_vehicle.py` | `e11_vehicle.csv` |
-| E12, Table 7 (30 m/s rows; 10 and 20 m/s in the CSV; figure code only) | `e12_integrated.py main` (+ `ekf*`) | `e12_main.csv`, `e12_ekf*.csv`, `*_trials.npz` |
-| E12, Table 8 (outage; net SE in the text) | `e12_integrated.py rev i`, `fair i`, `matched i` (i = 0…6) | `e12_rev_<i>.csv`, `e12_fair_<i>.csv`, `e12_matched_<i>.csv` |
+| E12, Fig. 4 (all speeds in the CSV) | `e12_integrated.py main` (+ `ekf*`) | `e12_main.csv`, `e12_ekf*.csv`, `*_trials.npz` |
+| E12, Table 7 (outage; net SE in the text) | `e12_integrated.py rev i`, `fair i`, `matched i` (i = 0…6) | `e12_rev_<i>.csv`, `e12_fair_<i>.csv`, `e12_matched_<i>.csv` |
 | E12 ablations, sweeps, stress, thresholds, beam-pair offset (text) | `e12_integrated.py stress`, `reappear*`, `sweeps`, `latency`, `design*`, `abpdelta i` | `e12_*.csv` |
 | E13 (text) | `e13_vibration.py vib|ou|hbt|harm` | `e13_*.csv` |
-| E14, Table 9 ((a) antenna-floor sweep 20-40 dB, (b) RIS size); bypass-path powers, value of the UAV and pointing in the text (TR 38.901 is specified only up to 100 GHz, so its shape is used as a generic pattern and its floor is swept) | `e14_link_physics.py` | `e14_bypass_paths.csv`, `e14_floor.csv`, `e14_value_uav.csv`, `e14_pointing.csv`, `e14_ris_size.csv` |
-| E17, Table 10 (standby path under intermittent blockage; hot, exhaustive and hierarchical re-acquisition) | `e17_blockage_standby.py` | `e17_blockage.csv` |
+| E14, Table 8 ((a) antenna-floor sweep 20-40 dB, (b) RIS size); bypass-path powers, value of the UAV and pointing in the text (TR 38.901 is specified only up to 100 GHz, so its shape is used as a generic pattern and its floor is swept) | `e14_link_physics.py` | `e14_bypass_paths.csv`, `e14_floor.csv`, `e14_value_uav.csv`, `e14_pointing.csv`, `e14_ris_size.csv` |
+| E17, Table 9 (standby path under intermittent blockage; hot, exhaustive and hierarchical re-acquisition) | `e17_blockage_standby.py` | `e17_blockage.csv` |
 | E15 (text) | `e15_wideband.py i`, i = 0…4 | `e15_wideband_<i>.csv` |
 | Figures | `make_figures.py`, `make_figures_extra.py` | `figures/` |
 
@@ -76,7 +76,7 @@ results stated only in the text are listed by experiment. Figures marked
 NumPy `default_rng`. Closed-loop runs use a 1-ms step and 0.5-s trials, except
 E9 (0.25-ms step, 0.1 s at τ = 0.75 ms), E11 (0.5-ms step, 0.2 s), E12 (0.5-ms
 step, 0.5 s; 120 trials in the main grid, 60 elsewhere; 40 trials of 0.25 s for
-Table 8) and E13 (0.1-ms step, 40 trials of 0.2 s; codebook comparison 1-ms step,
+Table 7) and E13 (0.1-ms step, 40 trials of 0.2 s; codebook comparison 1-ms step,
 100 trials of 0.5 s). E12 uses L_c = 20 and γ = 5; the codebook search uses 6 levels
 from the 3-dB offset.
 
@@ -86,7 +86,7 @@ from the 3-dB offset.
 - E8: 55 (shared draws), 1055 (EKF pilot noise), 77 (EKF tuning); E9: 99; E10: 606, calibration noise 4242
 - E11: the speed in m/s (10, 20, 30)
 - E12: 1200 + 7i for configuration i of each part; EKF pilot noise seed + 500000;
-  codebook and adaptive-EKF of Table 8 seed + 700000; antipodal beam pair seed + 800000;
+  codebook and adaptive-EKF of Table 7 seed + 700000; antipodal beam pair seed + 800000;
   matched beam pairs (part `matched`, same configurations and seeds as part `fair`) seed + 900000
 - E13: 1400 + 11i for configuration i, scheme j draws pilot noise from seed + 1000j, feed-forward dithering seed + 99
 - E2f: 5100 + j for case j; E16 reuses them and the same draws (probe and Gaussian columns identical to E2f)
