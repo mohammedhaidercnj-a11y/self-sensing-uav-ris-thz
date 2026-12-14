@@ -1,7 +1,7 @@
 """Phase sensitivities of every element to the UAV pose error and to the
 user displacement, computed EXACTLY by central finite differences of the
 spherical path lengths (no far-field approximation), plus the weighted
-dispersion matrix M of the earlier certificate.
+dispersion matrix M of the paper (Section 3.2).
 """
 from __future__ import annotations
 
@@ -43,7 +43,7 @@ def differential(J: np.ndarray, w: np.ndarray) -> np.ndarray:
 
 
 def dispersion_matrix(F: np.ndarray, w: np.ndarray) -> np.ndarray:
-    """M = sum_n w_n f_n f_n^T (the certificate's sensitivity matrix)."""
+    """M = sum_n w_n f_n f_n^T (the pose dispersion matrix of the paper)."""
     return (F * w[:, None]).T @ F
 
 

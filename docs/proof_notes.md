@@ -18,7 +18,7 @@ This file records, for every analytical result of the manuscript, where it is pr
 
 - The (d/d_F)^(-1) trend of the leakage outside span(G) in E1 is empirical. Proposition 1 gives the residual outside the ramp space; span(G) absorbs part of it because rotations also bend the phase front.
 - Proposition 2 is local (c = 0) and assumes one bypass path that is constant over a round. Time-varying multipath and a RIS-dependent ground bounce are tested numerically in E12 (stress part), not analysed.
-- The closed-loop reliability certificate (open-loop certificate with the post-sensing covariance as initial state) is not developed.
+- A closed-loop reliability bound (with the post-sensing covariance as the initial state) is not developed.
 
 ## Corrections made during the work
 

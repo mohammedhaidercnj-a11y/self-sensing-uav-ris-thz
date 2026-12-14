@@ -1,7 +1,7 @@
 """Reference geometry of the UAV-mounted RIS link with a mobile user.
 
-Conventions follow the authors' earlier work (ICCA 2026): a rigid planar
-N_a x N_a panel with half-wavelength pitch, carried by a UAV at q with attitude R.
+Conventions: a rigid planar N_a x N_a panel with half-wavelength pitch,
+carried by a UAV at q with attitude R.
 The UAV pose error is e = [dq; w] (translation, right-relative rotation vector),
 and the user displacement is d (3 coordinates).  All lengths in metres.
 """
